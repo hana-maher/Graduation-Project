@@ -16,9 +16,9 @@
 - [Overview](#overview)
 - [Architecture](#architecture)
 - [Tech Stack](#tech-stack)
-- [Pipeline & Execution Order](#pipeline-execution-order)
+- [Pipeline & Execution Order](#pipeline--execution-order)
 - [Repository Structure](#repository-structure)
-- [Installation & Setup](#installation-setup)
+- [Installation & Setup](#installation--setup)
 - [Data Dictionary](#data-dictionary)
 - [DAX Measure Layer](#dax-measure-layer)
 - [Power BI Dashboard](#power-bi-dashboard)
@@ -31,7 +31,6 @@
 - [Roadmap](#roadmap)
 - [Contributors](#contributors)
 - [License](#license)
-
 ---
 
 ## 📊 Overview
