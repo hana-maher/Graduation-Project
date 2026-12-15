@@ -27,7 +27,6 @@
 - [Key Insights](#-key-insights)
 - [Data Validation](#-data-validation)
 - [Known Limitations](#known-limitations)
-- [Roadmap](#roadmap)
 - [Contributors](#-contributors)
 - [License](#-license)
 ---
@@ -576,17 +575,6 @@ In Power BI the drill-through page totals match the SQL results. The three tools
 - **The death flag is report-level** while `is_fatal_outcome` is reaction-level; use distinct report counts for rates.
 - The Bronze load uses a hard-coded local path and must be updated per machine.
 - **`Dim_Country` and the date helper sheets in Excel are static lists**, not queries, so a new country or a new month in the source needs a manual refresh.
-
----
-
-# Roadmap
-
-- [ ] Re-pull the adverse event data without the per-query limit and compare the results
-- [ ] Add SQL Server Agent scheduling for the full pipeline
-- [ ] Add row-level security by country
-- [ ] Extend the model with prescription and sales volume data
-- [ ] Rebuild one dashboard page in Python (pandas + Streamlit) as a comparison
-- [ ] Add automated data-quality tests with expected thresholds
 
 ---
 
