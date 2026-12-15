@@ -94,7 +94,7 @@ The dashboards are built to answer these ten questions:
 
 ---
 
-# 🏗️ Architecture
+# Architecture
 
 ```mermaid
 flowchart LR
@@ -165,7 +165,7 @@ flowchart LR
 
 ---
 
-# 🛠️ Tech Stack
+# Tech Stack
 
 | Technology | Role | Why It Was Chosen |
 |---|---|---|
@@ -180,7 +180,7 @@ flowchart LR
 
 ---
 
-# ⚙️ Pipeline & Execution Order
+# Pipeline & Execution Order
 
 Five SQL scripts, run in order. Every script drops and recreates its own objects, so the whole pipeline can be re-run from the start.
 
@@ -562,7 +562,7 @@ In Power BI the drill-through page totals match the SQL results. The three tools
 
 ---
 
-# ⚠️ Known Limitations
+# Known Limitations
 
 - **Adverse event reports are not proof of causation.** There is no control group of patients who took the drug without a reaction, and reporting rates vary by country. The report describes associations in reported data, not causal effects.
 - **Reporting bias**: a country with a mandatory reporting system will always appear larger.
@@ -579,7 +579,7 @@ In Power BI the drill-through page totals match the SQL results. The three tools
 
 ---
 
-# 🗺️ Roadmap
+# Roadmap
 
 - [ ] Re-pull the adverse event data without the per-query limit and compare the results
 - [ ] Add SQL Server Agent scheduling for the full pipeline
