@@ -596,11 +596,11 @@ DEPI (Digital Egypt Pioneers Initiative) graduation project.
 
 | Name | Role |
 |---|---|
-| Hana Maher Yousef Mohamed | Team member |
-| Mai Mohamed Mahmoud Lotfy | Team member |
-| Rahma Hamdy Fathy Abdelaal | SQL data warehouse (Bronze, Silver, Gold) and Power BI data model |
-| Fatma Ramadan Ahmed Ali | Team member |
-| Esraa Mohamed Salah Eldin Mohamedi | Data analysis, DAX measures, dashboards |
+| Hana Maher Yousef Mohamed | Designed and developed the interactive Power BI Dashboard |
+| Mai Mohamed Mahmoud Lotfy | Performed data cleaning and transformation using Power Query and prepared Excel Reports |
+| Rahma Hamdy Fathy Abdelaal | Worked on SQL queries and data exploration |
+| Fatma Ramadan Ahmed Ali | Performed data cleaning using Power Query and designed interactive Excel Dashboard |
+| Esraa Mohamed Salah Eldin Mohamedi | Created DAX measures and developed the data model |
 | **Eng. Adel Youssef** | Mentor & Supervisor |
 
 Contact: open an issue on this repository.
