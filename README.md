@@ -526,8 +526,7 @@ The same analysis rebuilt in **Microsoft Excel**, on the same five source files,
 ### 4. Market & Search
 ![Excel Market and Search](Excel/Dashboard%204.PNG)
 
-### 5. Drug D
-Safety
+### 5. Drug Safety
 ![Excel Drug Safety](Excel/Dashboard%205.PNG)
 
 ### 6. Market Performance & Trial Activity
