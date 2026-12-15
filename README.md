@@ -514,23 +514,23 @@ The same analysis rebuilt in **Microsoft Excel**, on the same five source files,
 
 ### Excel Dashboard Preview
 
-#### 1. Overview
-![Excel Overview](excel/01_overview.jpg)
+### 1. Overview
+![Excel Overview](Excel/Dashboard%201.PNG)
 
-#### 2. Drug Safety
-![Excel Drug Safety](excel/02_drug_safety.jpg)
+### 2. Drug Safety
+![Excel Drug Safety](Excel/Dashboard%204.PNG)
 
-#### 3. Clinical Reports
-![Excel Clinical Reports](excel/03_clinical_reports.jpg)
+### 3. Clinical Reports
+![Excel Clinical Reports](Excel/Dashboard%203.PNG)
 
-#### 4. Patients & Countries
-![Excel Patients and Countries](excel/04_patients_countries.jpg)
+### 4. Patients & Countries
+![Excel Patients and Countries](Excel/Dashboard%202.PNG)
 
-#### 5. Market & Search
-![Excel Market and Search](excel/05_market_search.jpg)
+### 5. Market & Search
+![Excel Market and Search](Excel/Dashboard%205.PNG)
 
-#### 6. Market Performance & Trial Activity
-![Excel Market Performance](excel/06_market_trial_activity.jpg)
+### 6. Market Performance & Trial Activity
+![Excel Market Performance](Excel/Dashboard%206.PNG)
 
 ---
 
