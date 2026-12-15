@@ -517,17 +517,18 @@ The same analysis rebuilt in **Microsoft Excel**, on the same five source files,
 ### 1. Overview
 ![Excel Overview](Excel/Dashboard%201.PNG)
 
-### 2. Drug Safety
-![Excel Drug Safety](Excel/Dashboard%204.PNG)
+### 2. Patients & Countries
+![Excel Patients and Countries](Excel/Dashboard%202.PNG)
 
 ### 3. Clinical Reports
 ![Excel Clinical Reports](Excel/Dashboard%203.PNG)
 
-### 4. Patients & Countries
-![Excel Patients and Countries](Excel/Dashboard%202.PNG)
+### 4. Market & Search
+![Excel Market and Search](Excel/Dashboard%204.PNG)
 
-### 5. Market & Search
-![Excel Market and Search](Excel/Dashboard%205.PNG)
+### 5. Drug D
+Safety
+![Excel Drug Safety](Excel/Dashboard%205.PNG)
 
 ### 6. Market Performance & Trial Activity
 ![Excel Market Performance](Excel/Dashboard%206.PNG)
