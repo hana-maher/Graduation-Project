@@ -208,58 +208,43 @@ Five SQL scripts, run in order. Every script drops and recreates its own objects
 
 # 📁 Repository Structure
 
-```text
-project root/
+text
+Graduation-Project/
 │
 ├── README.md
+├── Infographic.jpeg
+├── Project Description & Data Dictionary
 │
-├── data/
-│   ├── adverse_events.csv
-│   ├── clinical_trials.csv
-│   ├── search_trends.csv
-│   ├── stock_prices.csv
-│   └── drugs_overview.csv
+├── Raw Data/              # source files
+├── Script/                # T-SQL scripts (Bronze → Silver → Gold)
+├── Documentation/         # project documentation
 │
-├── sql/
-│   ├── 00_initialize_database.sql
-│   ├── 01a_bronze_load.sql
-│   ├── 01b_bronze_profiling.sql
-│   ├── 02_silver_transformation.sql
-│   └── 03_gold.sql
+├── Excel/
+│   ├── Cleaned Excel/
+│   ├── Beyond the dose.xlsx
+│   ├── Dashboard 1.PNG ... Dashboard 6.PNG
+│   └── Report 1.PNG, Report 2.PNG
 │
-├── power bi/
-│   ├── GLP1_Analysis.pbix
-│   ├── model_galaxy_schema.png
-│   ├── 01_home.jpg
-│   ├── 02_adverse_events.jpg
-│   ├── 03_drug_safety.jpg
-│   ├── 04_clinical_trials.jpg
-│   ├── 05_stock_performance.jpg
-│   ├── 06_search_trends.jpg
-│   └── 07_drill_through.jpg
+├── Power BI/
+│   ├── Beyond The Dose.pbix
+│   ├── Dashboard 1.PNG ... Dashboard 6.PNG
+│   ├── Drill Through.PNG
+│   └── Model.PNG
 │
-├── excel/
-│   ├── GLP1_Dashboard.xlsx
-│   ├── 01_overview.jpg
-│   ├── 02_drug_safety.jpg
-│   ├── 03_clinical_reports.jpg
-│   ├── 04_patients_countries.jpg
-│   ├── 05_market_search.jpg
-│   └── 06_market_trial_activity.jpg
-│
-└── docs/
-    ├── sql_documentation.pdf
-    └── presentation.pdf
+└── PowerPoint/            # presentation
+
 ```
 
-| Folder | Purpose |
+| Folder / File | Purpose |
 |---|---|
-| `data/` | Raw source files |
-| `sql/` | All T-SQL scripts in required execution order |
-| `power bi/` | `.pbix` file, model screenshot and dashboard page exports |
-| `excel/` | Excel workbook and the six page exports of the Excel dashboard |
-| `docs/` | SQL documentation and presentation material |
-
+| Raw Data/ | Raw source files |
+| Script/ | All T-SQL scripts in required execution order |
+| Documentation/ | Project documentation |
+| Excel/ | Excel workbook, cleaned data and dashboard page exports |
+| Power BI/ | .pbix file, model screenshot and dashboard page exports |
+| PowerPoint/ | Presentation material |
+| Infographic.jpeg | Project infographic |
+| Project Description & Data Dictionary | Project description and data dictionary |
 ---
 
 # 🚀 Installation & Setup
