@@ -215,37 +215,39 @@ Graduation-Project/
 ├── Infographic.jpeg
 ├── Project Description & Data Dictionary
 │
-├── Raw Data/              # source files
-├── Script/                # T-SQL scripts (Bronze → Silver → Gold)
-├── Documentation/         # project documentation
+├── Raw Data/
+├── Documentation/
+├── PowerPoint/
+│
+├── Script/
+│   ├── 00_initialize_database.sql
+│   ├── 01a_bronze_load.sql
+│   ├── 01b_bronze_profiling.sql
+│   ├── 02_silver_transformation.sql
+│   └── 03_gold.sql
 │
 ├── Excel/
 │   ├── Cleaned Excel/
 │   ├── Beyond the dose.xlsx
-│   ├── Dashboard 1.PNG ... Dashboard 6.PNG
-│   └── Report 1.PNG, Report 2.PNG
+│   ├── Dashboard 1.PNG
+│   ├── Dashboard 2.PNG
+│   ├── Dashboard 3.PNG
+│   ├── Dashboard 4.PNG
+│   ├── Dashboard 5.PNG
+│   ├── Dashboard 6.PNG
+│   ├── Report 1.PNG
+│   └── Report 2.PNG
 │
-├── Power BI/
-│   ├── Beyond The Dose.pbix
-│   ├── Dashboard 1.PNG ... Dashboard 6.PNG
-│   ├── Drill Through.PNG
-│   └── Model.PNG
-│
-└── PowerPoint/            # presentation
-
-```
-
-| Folder / File | Purpose |
-|---|---|
-| Raw Data/ | Raw source files |
-| Script/ | All T-SQL scripts in required execution order |
-| Documentation/ | Project documentation |
-| Excel/ | Excel workbook, cleaned data and dashboard page exports |
-| Power BI/ | .pbix file, model screenshot and dashboard page exports |
-| PowerPoint/ | Presentation material |
-| Infographic.jpeg | Project infographic |
-| Project Description & Data Dictionary | Project description and data dictionary |
----
+└── Power BI/
+    ├── Beyond The Dose.pbix
+    ├── Dashboard 1.PNG
+    ├── Dashboard 2.PNG
+    ├── Dashboard 3.PNG
+    ├── Dashboard 4.PNG
+    ├── Dashboard 5.PNG
+    ├── Dashboard 6.PNG
+    ├── Drill Through.PNG
+    └── Model.PNG
 
 # 🚀 Installation & Setup
 
