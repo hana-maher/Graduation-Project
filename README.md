@@ -458,26 +458,28 @@ Base measures such as `[Total Reports]` and `[Total Trials]` are reused inside t
 ## Dashboard Preview
 
 ### 1. Home Page
-![Home Page](power%20bi/01_home.jpg)
+![Home Page](Power%20BI/Dashboard%201.PNG)
 
 ### 2. Adverse Events Analysis
-![Adverse Events](power%20bi/02_adverse_events.jpg)
+![Adverse Events](Power%20BI/Dashboard%202.PNG)
 
 ### 3. Drug Safety & Demographic
-![Drug Safety](power%20bi/03_drug_safety.jpg)
+![Drug Safety](Power%20BI/Dashboard%203.PNG)
 
 ### 4. Clinical Trials Analysis
-![Clinical Trials](power%20bi/04_clinical_trials.jpg)
+![Clinical Trials](Power%20BI/Dashboard%204.PNG)
 
 ### 5. Stock Performance (LLY vs NVO)
-![Stock Performance](power%20bi/05_stock_performance.jpg)
+![Stock Performance](Power%20BI/Dashboard%205.PNG)
 
 ### 6. Search Trends & Market Interest
-![Search Trends](power%20bi/06_search_trends.jpg)
+![Search Trends](Power%20BI/Dashboard%206.PNG)
 
-### 7. Drug Details (drill-through)
-![Drill Through](power%20bi/07_drill_through.jpg)
+### Drill Through
+![Drill Through](Power%20BI/Drill%20Through.PNG)
 
+### Data Model
+![Data Model](Power%20BI/Model.PNG)
 ---
 
 # 📗 Excel Dashboard
