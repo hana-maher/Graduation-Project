@@ -16,7 +16,6 @@
 - [Architecture](#architecture)
 - [Tech Stack](#tech-stack)
 - [Pipeline & Execution Order](#pipeline--execution-order)
-- [Repository Structure](#-repository-structure)
 - [Installation & Setup](#-installation--setup)
 - [Data Dictionary](#-data-dictionary)
 - [DAX Measure Layer](#-dax-measure-layer)
@@ -205,49 +204,6 @@ Five SQL scripts, run in order. Every script drops and recreates its own objects
 - **Drugs:** blank brand names become `Not Marketed`.
 
 ---
-
-# 📁 Repository Structure
-
-text
-Graduation-Project/
-│
-├── README.md
-├── Infographic.jpeg
-├── Project Description & Data Dictionary
-│
-├── Raw Data/
-├── Documentation/
-├── PowerPoint/
-│
-├── Script/
-│   ├── 00_initialize_database.sql
-│   ├── 01a_bronze_load.sql
-│   ├── 01b_bronze_profiling.sql
-│   ├── 02_silver_transformation.sql
-│   └── 03_gold.sql
-│
-├── Excel/
-│   ├── Cleaned Excel/
-│   ├── Beyond the dose.xlsx
-│   ├── Dashboard 1.PNG
-│   ├── Dashboard 2.PNG
-│   ├── Dashboard 3.PNG
-│   ├── Dashboard 4.PNG
-│   ├── Dashboard 5.PNG
-│   ├── Dashboard 6.PNG
-│   ├── Report 1.PNG
-│   └── Report 2.PNG
-│
-└── Power BI/
-    ├── Beyond The Dose.pbix
-    ├── Dashboard 1.PNG
-    ├── Dashboard 2.PNG
-    ├── Dashboard 3.PNG
-    ├── Dashboard 4.PNG
-    ├── Dashboard 5.PNG
-    ├── Dashboard 6.PNG
-    ├── Drill Through.PNG
-    └── Model.PNG
 
 # 🚀 Installation & Setup
 
